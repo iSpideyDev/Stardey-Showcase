@@ -8,6 +8,10 @@ Initially focused on Telegram Stars and Telegram Premium, Stardey combines autom
 
 The platform is built with a focus on speed, reliability, competitive pricing, and automation.
 
+<p align="center">
+  <img src="docs/assets/overview/main-menu.jpg" width="250">
+</p>
+
 ---
 
 ## ✨ Features
@@ -22,6 +26,13 @@ The platform is built with a focus on speed, reliability, competitive pricing, a
 - Interactive purchasing flow
 - Invoice generation
 
+<p align="center">
+  <img src="docs/assets/products/stars-catalog.jpg" width="200">
+  <img src="docs/assets/products/premium-catalog.jpg" width="200">
+</p>
+
+---
+
 ### 📦 Order Management
 
 - Automated order creation and processing
@@ -31,6 +42,13 @@ The platform is built with a focus on speed, reliability, competitive pricing, a
 - Order cancellation and expiration handling
 - Delivery status management
 
+<p align="center">
+  <img src="docs/assets/orders/target-selecting.jpg" width="200">
+  <img src="docs/assets/orders/invoice.jpg" width="200">
+</p>
+
+---
+
 ### 💳 Payment System
 
 - Card-to-card payments
@@ -39,6 +57,14 @@ The platform is built with a focus on speed, reliability, competitive pricing, a
 - Owner approval and rejection workflow
 - Pending payment management
 - Payment status tracking
+
+<p align="center">
+  <img src="docs/assets/payments/payment-method.jpg" width="200">
+  <img src="docs/assets/payments/pay-from-wallet.jpg" width="200">
+  <img src="docs/assets/payments/pay-from-card.jpg" width="200">
+</p>
+
+---
 
 ### 💰 Customer Wallet
 
@@ -50,6 +76,16 @@ The platform is built with a focus on speed, reliability, competitive pricing, a
 - Automatic balance restoration for eligible cancelled or failed orders
 - Transaction tracking
 
+<p align="center">
+  <img src="docs/assets/wallet/wallet-main.jpg" width="150">
+  <img src="docs/assets/wallet/deposit-invoice.jpg" width="150">
+  <img src="docs/assets/wallet/receipt-received.jpg" width="150">
+  <img src="docs/assets/wallet/receipt-acceptance.jpg" width="150">
+  <img src="docs/assets/wallet/receipt-accepted.jpg" width="150">
+</p>
+
+---
+
 ### 🚀 Automated Fulfilment
 
 - External supplier API integration
@@ -58,6 +94,8 @@ The platform is built with a focus on speed, reliability, competitive pricing, a
 - Supplier order tracking
 - Delivery result handling
 - Failure and refund management
+
+---
 
 ### 👤 Customer Experience
 
@@ -68,6 +106,13 @@ The platform is built with a focus on speed, reliability, competitive pricing, a
 - Simple navigation and purchasing flow
 - Customer support access
 - Custom Telegram emoji support
+
+<p align="center">
+  <img src="docs/assets/overview/profile-and-support.jpg" width="200">
+  <img src="docs/assets/overview/history.jpg" width="200">
+</p>
+
+---
 
 ### 🛠️ Owner Management
 
@@ -80,11 +125,23 @@ The platform is built with a focus on speed, reliability, competitive pricing, a
 - Order monitoring
 - Administrative controls
 
+<p align="center">
+  <img src="docs/assets/admin/wallet-management.jpg" width="150">
+  <img src="docs/assets/admin/total-statistics.jpg" width="150">
+  <img src="docs/assets/admin/supplier-info.jpg" width="150">
+  <img src="docs/assets/admin/recent-events.jpg" width="150">
+  <img src="docs/assets/admin/action-on-wallet.jpg" width="150">
+</p>
+
 ---
 
 ## 🏗️ Architecture
 
 Stardey follows a **feature-based architecture** designed to keep the application modular, maintainable, and extensible.
+
+<p align="center">
+  <img src="docs/assets/architecture/stardey-architecture.png" width="250">
+</p>
 
 The project separates shared infrastructure, business logic, database operations, and external integrations.
 
@@ -100,6 +157,30 @@ Main architectural principles include:
 - Prevention of duplicate order execution
 
 External services are accessed through dedicated integration modules, keeping provider-specific implementation details separate from the core business logic.
+
+<p align="center">
+  <img src="docs/assets/codebase/codebase.jpg" width="200">
+  <img src="docs/assets/codebase/payments.jpg" width="200">
+  <img src="docs/assets/codebase/integration.jpg" width="200">
+  <img src="docs/assets/codebase/tests.jpg" width="200">
+</p>
+
+---
+
+## Code Example
+
+A look at how Stardey handles core business operations through
+modular services and reusable business logic.
+
+### Invoice Creation (`orders/service.py`)
+
+<p align="center">
+  <img src="docs/assets/codebase/create-invoice-1.jpg" width="300">
+  <img src="docs/assets/codebase/create-invoice-2.jpg" width="300">
+  <img src="docs/assets/codebase/create-invoice-3.jpg" width="300">
+</p>
+
+```python```
 
 ---
 
@@ -184,12 +265,6 @@ The initial product scope and its core features have been implemented. Deploymen
 **Product Language:** Persian
 
 **Project Type:** Private Commercial Project
-
----
-
-## 📸 Screenshots & Demo
-
-Screenshots and demonstration videos will be added to showcase Stardey's interface, purchasing workflow, wallet system, and management features.
 
 ---
 
