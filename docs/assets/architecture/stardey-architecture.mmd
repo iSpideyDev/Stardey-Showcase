@@ -1,0 +1,39 @@
+
+flowchart TB
+    U["Telegram Users & Owner"]
+    TG["Telegram Bot<br/>python-telegram-bot"]
+
+    subgraph APP["Stardey Application"]
+        direction TB
+
+        subgraph FEATURES["Feature Modules"]
+            H["Handlers"]
+            S["Services"]
+            M["Models"]
+            K["Keyboards"]
+        end
+
+        C["Core<br/>Shared Configuration & Utilities"]
+        I["Integrations<br/>Supplier API Client"]
+    end
+
+    DB[("PostgreSQL")]
+    SUP["External Supplier API"]
+
+    U <--> TG
+    TG <--> H
+    H --> S
+    H --> K
+    S --> M
+    M <--> DB
+    S <--> I
+    I <--> SUP
+    C -. "Shared infrastructure" .-> FEATURES
+
+    classDef telegram fill:#2563eb,color:#fff,stroke:#2563eb
+    classDef database fill:#059669,color:#fff,stroke:#059669
+    classDef external fill:#d97706,color:#fff,stroke:#d97706
+
+    class U,TG telegram
+    class DB database
+    class SUP external
