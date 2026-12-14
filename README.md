@@ -4,6 +4,8 @@
 
 Stardey is a Telegram-based digital commerce platform designed to make purchasing digital products fast, simple, and convenient.
 
+A production-ready Telegram commerce platform, built and deployed from the ground up.
+
 Initially focused on Telegram Stars and Telegram Premium, Stardey combines automated order processing, external supplier integrations, flexible payment options, and an intuitive shopping experience into a single Telegram bot.
 
 The platform is built with a focus on speed, reliability, competitive pricing, and automation.
@@ -181,6 +183,44 @@ modular services and reusable business logic.
 </p>
 
 ```python```
+
+---
+
+## Production Deployment & Operations
+
+Stardey is deployed and running in a production environment using Docker and Docker Compose.
+
+The production setup includes automated deployment, database backup and recovery workflows, and application health checks.
+
+### Production Infrastructure
+
+- **Docker & Docker Compose:** Containerized application with production-specific configuration.
+- **Automated Deployment:** Deploy and update the application directly from the GitHub repository using a single command.
+- **Preflight Checks:** Automated environment and service health checks to verify system readiness after deployment.
+
+<p align="center">
+  <img src="docs/assets/deployment/preflight.png" width="300">
+  <img src="docs/assets/deployment/deploy_1.png" width="300">
+  <img src="docs/assets/deployment/deploy_2.png" width="300">
+</p>
+
+---
+
+### Database Backup & Recovery
+
+- **Automated Backups:** PostgreSQL database backups every 6 hours and kept for 14 days.
+- **Database Restoration:** Dedicated scripts to restore the database from existing backups.
+- **Backup Downloads:** Download database backups directly to a local machine.
+- **Backup Management:** Dedicated scripts and workflows for database backup and recovery operations.
+
+### Production Status
+
+<badge color="success">Live & Operational</badge>
+
+Stardey is currently running in production and serving real users.
+
+**[Bot link](t.me/iiStardeyBot)**
+**[Bot's Channel](t.me/officialstardey)**
 
 ---
 
