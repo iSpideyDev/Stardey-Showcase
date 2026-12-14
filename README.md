@@ -213,15 +213,6 @@ The production setup includes automated deployment, database backup and recovery
 - **Backup Downloads:** Download database backups directly to a local machine.
 - **Backup Management:** Dedicated scripts and workflows for database backup and recovery operations.
 
-### Production Status
-
-<badge color="success">Live & Operational</badge>
-
-Stardey is currently running in production and serving real users.
-
-**[Bot link](t.me/iiStardeyBot)**
-**[Bot's Channel](t.me/officialstardey)**
-
 ---
 
 ## 🛠️ Tech Stack
@@ -294,11 +285,12 @@ Planned directions include:
 
 ## 📌 Project Status
 
-**Core development completed — awaiting official launch.**
+### Stardey is currently running in production and serving real users ✅
 
-The initial product scope and its core features have been implemented. Deployment and launch preparations remain.
+**[Bot link](t.me/iiStardeyBot)**
+**[Bot's Channel](t.me/officialstardey)**
 
-**Current Version:** `0.1.8`
+**Current Version:** `1.0.0`
 
 **Platform:** Telegram
 
